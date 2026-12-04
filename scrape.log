@@ -1,0 +1,5 @@
+kaufland ok 280
+lidl: z wyszukiwarki 60 | ze stron dodatkowo 20 | błędy: ["lidl_piekarnia: HTTPError('404 Client Error: Not Found for url: https://www.lidl.pl/h/piekarnia/h10096086')"]
+lidl ok 80
+aldi ok 140
+Zapisano 468 ofert do data/promos.json
