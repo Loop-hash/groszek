@@ -1,0 +1,5 @@
+kaufland ok 258
+lidl: z wyszukiwarki 60 | ze stron dodatkowo 29 | błędy: ["lidl_przyprawy: HTTPError('404 Client Error: Not Found for url: https://www.lidl.pl/h/oleje-sosy-i-przyprawy/h10096110')"]
+lidl ok 89
+aldi ok 82
+Zapisano 399 ofert do data/promos.json
