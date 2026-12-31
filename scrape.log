@@ -1,0 +1,5 @@
+kaufland ok 468
+lidl: z wyszukiwarki 60 | ze stron dodatkowo 3 | błędy: ["lidl_piekarnia: HTTPError('404 Client Error: Not Found for url: https://www.lidl.pl/h/piekarnia/h10096086')", "lidl_przyprawy: HTTPError('404 Client Error: Not Found for url: https://www.lidl.pl/h/oleje-sosy-i-przyprawy/h10096110')"]
+lidl ok 63
+aldi ok 81
+Zapisano 559 ofert do data/promos.json
